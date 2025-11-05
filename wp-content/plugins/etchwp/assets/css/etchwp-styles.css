@@ -1,0 +1,329 @@
+/**
+ * EtchWP Plugin Styles
+ * Pizza Restaurant Homepage
+ */
+
+/* Reset and Base Styles */
+.etchwp-fullwidth-page {
+    margin: 0;
+    padding: 0;
+}
+
+.etchwp-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Hero Section */
+.etchwp-hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #d32f2f 0%, #f44336 100%);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: #fff;
+    text-align: center;
+}
+
+.etchwp-hero-overlay {
+    background: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    padding: 60px 20px;
+}
+
+.etchwp-hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.etchwp-hero-title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin: 0 0 20px 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    line-height: 1.2;
+}
+
+.etchwp-hero-subtitle {
+    font-size: 1.5rem;
+    margin: 0 0 30px 0;
+    font-weight: 300;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.etchwp-hero-button {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: #ffc107;
+    color: #000;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.etchwp-hero-button:hover {
+    background-color: #ffb300;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    color: #000;
+}
+
+/* Section Title */
+.etchwp-section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin: 0 0 50px 0;
+    color: #333;
+    font-weight: bold;
+    position: relative;
+    padding-bottom: 20px;
+}
+
+.etchwp-section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: #d32f2f;
+    border-radius: 2px;
+}
+
+/* Menu Section */
+.etchwp-menu-section {
+    padding: 80px 0;
+    background-color: #f9f9f9;
+}
+
+.etchwp-menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.etchwp-menu-item {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.etchwp-menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.etchwp-menu-item-image {
+    height: 200px;
+    background: linear-gradient(135deg, #ff6b6b 0%, #ff8e53 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.etchwp-menu-placeholder {
+    font-size: 5rem;
+    opacity: 0.8;
+}
+
+.etchwp-menu-item-content {
+    padding: 25px;
+}
+
+.etchwp-menu-item-title {
+    font-size: 1.5rem;
+    margin: 0 0 10px 0;
+    color: #333;
+    font-weight: bold;
+}
+
+.etchwp-menu-item-description {
+    color: #666;
+    margin: 0 0 15px 0;
+    line-height: 1.6;
+}
+
+.etchwp-menu-item-price {
+    font-size: 1.3rem;
+    color: #d32f2f;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* About Section */
+.etchwp-about-section {
+    padding: 80px 0;
+    background: #fff;
+}
+
+.etchwp-about-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.etchwp-about-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.etchwp-about-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.etchwp-feature {
+    text-align: center;
+    padding: 30px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.etchwp-feature:hover {
+    transform: translateY(-5px);
+}
+
+.etchwp-feature-icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.etchwp-feature h4 {
+    font-size: 1.3rem;
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.etchwp-feature p {
+    color: #666;
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* Contact Section */
+.etchwp-contact-section {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+}
+
+.etchwp-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.etchwp-contact-item {
+    text-align: center;
+    padding: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.etchwp-contact-icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.etchwp-contact-item h4 {
+    font-size: 1.2rem;
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.etchwp-contact-item p {
+    margin: 0;
+    color: #666;
+}
+
+.etchwp-contact-item a {
+    color: #d32f2f;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.etchwp-contact-item a:hover {
+    color: #f44336;
+}
+
+.etchwp-hours {
+    text-align: center;
+    margin-top: 50px;
+    padding: 40px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.etchwp-hours h3 {
+    font-size: 1.8rem;
+    margin: 0 0 20px 0;
+    color: #333;
+}
+
+.etchwp-hours p {
+    margin: 10px 0;
+    color: #666;
+    font-size: 1.05rem;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .etchwp-hero-title {
+        font-size: 2.5rem;
+    }
+
+    .etchwp-hero-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .etchwp-section-title {
+        font-size: 2rem;
+    }
+
+    .etchwp-menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .etchwp-about-features,
+    .etchwp-contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Page Content Wrapper */
+.etchwp-page-content {
+    margin: 0;
+    padding: 0;
+}
+
+.etchwp-page-content > section:first-child {
+    margin-top: 0;
+}
